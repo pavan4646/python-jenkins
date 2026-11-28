@@ -3,4 +3,5 @@ __pycache__/
 .venv/
 venv/
 deployed_app/
+target/
 test-results.xml
