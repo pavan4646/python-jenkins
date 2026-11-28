@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+deployed_app/
+test-results.xml

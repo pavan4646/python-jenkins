@@ -1,0 +1,2 @@
+# Zero external packages required (uses Python 3 standard library).
+# Add third-party packages here when needed (e.g., flask, pytest, requests).
